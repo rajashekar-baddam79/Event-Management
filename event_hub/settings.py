@@ -85,9 +85,9 @@ DATABASES = {
     # }
     'default': {
            'ENGINE' : 'django.db.backends.mysql',
-           'NAME' : 'event_system',
-           'USER' : 'root',
-           'PASSWORD' : 'python3',
+           'NAME' : env('DATABASE_NAME'),
+           'USER' : env('DATABASE_USER'),
+           'PASSWORD' : env('DATABASE_PASSWORD'),
            'HOST' : 'localhost',
            'PORT' : '3306'
     }
